@@ -17,11 +17,11 @@ const LatestPhoneCard = () => {
   ];
 
   return (
-    <div className="w-full max-h-[720px] overflow-y-auto [&::-webkit-scrollbar]:w-2 
+    <div className="w-full h-full overflow-y-auto [&::-webkit-scrollbar]:w-2 
   [&::-webkit-scrollbar-track]:bg-gray-100 
   [&::-webkit-scrollbar-thumb]:bg-gray-400 
   [&::-webkit-scrollbar-thumb:hover]:bg-gray-600 p-2">
-      <div className="grid grid-cols-3 gap-4">
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-3">
         {phones.map((phone) => (
           <div
             key={phone.id}
@@ -38,9 +38,9 @@ const LatestPhoneCard = () => {
             </div>
 
             {/* Content */}
-            <div className="p-2 space-y-1">
-              <h3 className="text-md font-semibold line-clamp-2">{phone.name}</h3>
-              <p className="text-md text-green-600">{phone.price}</p>
+            <div className="p-2 space-y-1 text-sm md:text-md">
+              <h3 className="font-semibold line-clamp-2">{phone.name}</h3>
+              <p className="text-green-600">{phone.price}</p>
             </div>
           </div>
         ))}

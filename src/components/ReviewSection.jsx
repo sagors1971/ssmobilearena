@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const ReviewSection = () => {
   return (
-    <div className="w-2/3 pl-3 gap-2 flex">
+    <div className="w-full pl-3 gap-2 flex">
       {/* Left Section */}
       <div className="w-1/2">
         <Link href="/reviews/samsung-galaxy-s25-ultra" className="block h-full">

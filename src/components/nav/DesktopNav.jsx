@@ -3,8 +3,8 @@ import React from 'react'
 
 const DesktopNav = () => {
   return (
-          <div className="hidden lg:flex bg-gray-100 px-6 py-2">
-        <nav className="flex gap-6 text-sm font-medium text-gray-700">
+          <div className="hidden lg:flex bg-gray-200 px-6 py-2">
+        <nav className="flex gap-6 text-sm font-medium text-gray-800">
           <Link href="/" className="hover:text-blue-500">
             Home
           </Link>

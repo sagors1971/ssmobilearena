@@ -3,7 +3,7 @@ import { ListPlus, Megaphone, Search, Smartphone } from "lucide-react";
 import Link from "next/link";
 const BrandsCard = () => {
   return (
-    <div className="w-1/3 overflow-hidden bg-gray-50">
+    <div className="w-full overflow-hidden bg-gray-50">
         <Link href="" className="group  text-md font-semibold">
           <div className="flex items-center justify-center bg-gray-400 w-full h-12 group-hover:bg-amber-700 transition">
             <div className="flex  relative gap-1 text-white">

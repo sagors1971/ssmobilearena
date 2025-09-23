@@ -25,7 +25,7 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <div className="w-screen h-screen bg-gray-200 overflow-hidden">
-          <div className="mx-auto h-full max-w-[1250px] bg-gray-50">
+          <div className="mx-auto h-full max-w-[1250px] bg-white">
             <Navbar />
             {children}
           </div>
